@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Andrew's Axle",
+    "images": ["andrews-axle-01.jpg"],
+    "price": null,
+    "description": "Inspired by gripsport Axle Deadlift world record holder and designed after Herman Goerner's massive challenge barbell we have a 2-3/8\" axle barbell. Polished natural steel center at 2-3/8\" thick non-revolving. The bar is the full length and size as a competition Olympic barbell. The loading area is machined to fit high end bumper plates.",
+    "specs": [
+      {
+        "name": "Length",
+        "value": "7 ft (Same as an Olympic Barbell)"
+      },
+      {
+        "name": "Grip Diameter",
+        "value": "2-3/8 in"
+      },
+      {
+        "name": "Empty Weight",
+        "value": "37.5 lb"
+      }
+    ]
+  }
+]
