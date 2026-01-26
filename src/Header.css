@@ -1,0 +1,22 @@
+.title-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.title-text {
+    text-align: center;
+}
+
+.navbar-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.navbar-link {
+    width: 9ch;
+    text-align: center;
+}
