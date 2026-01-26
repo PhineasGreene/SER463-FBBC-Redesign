@@ -18,5 +18,36 @@
         "value": "37.5 lb"
       }
     ]
+  },
+  {
+    "name": "Legends Anvil",
+    "description": "Cast steel replicas from a real 170 pound anvil with a 3\" base that slopes at an uneven rate to the point. ",
+    "thumbnail": "anvil-perfect-02.jpg",
+    "variations": [
+      {
+        "name": "Base Version",
+        "images": ["anvil-base-01.jpg", "anvil-base-02.jpg", "anvil-casting.jpg"],
+        "price": 185,
+        "description": "Cast handle with eye-hook that can be hooked to any loading pin, cable machine or pull up bar to train your hands for the day that anvil lift crosses your path."
+      },
+      {
+        "name": "Perfect Version",
+        "images": ["anvil-perfect-01.jpg", "anvil-perfect-02.jpg", "anvil-casting.jpg"],
+        "price": 235,
+        "description": "Same Cast anvil including all the parts needed to simulate a real anvil at more than half the cost. Comes with the mounting bracket on the anvil to hook to an Omni Loading pin. Loading Pin included. Anvil head sits at a 25 Degree angle the same as the anvil it was cast from, And sits at the same height as the real thing. This is the most accurate anvil trainer available… short of having a full size anvil to train on. Note: This will be the version that will be required for record lists."
+      },
+      {
+        "name": "Premium Version",
+        "images": ["anvil-perfect-01.jpg", "anvil-perfect-02.jpg", "anvil-premium-01.jpg", "anvil-premium-02.jpg", "anvil-casting.jpg"],
+        "price": 285,
+        "description": "Same combo as the perfect vision but with the full Omni loading pin top that will allow you to use your loading pin with Climber pinches and any carabiner tools with ease."
+      },
+      {
+        "name": "Pin Adapter (Adapter Only)",
+        "images": ["anvil-adapter-01.jpg", "anvil-adapter-02.jpg"],
+        "price": 60,
+        "description": "For those looking to upgrade their base anvil to mount on to a Omni loading pin. Includes bolt."
+      }
+    ]
   }
 ]
