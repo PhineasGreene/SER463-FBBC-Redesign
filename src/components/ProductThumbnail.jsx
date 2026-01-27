@@ -1,8 +1,8 @@
-import "./ProductThumbnail.css"
+import "./stylesheets/ProductThumbnail.css"
 import {Link} from "react-router-dom";
 
 function ProductThumbnail({ product }) {
-    const image_url = `images/${product.thumbnail ?  product.thumbnail : product.images[0]}`
+    const image_url = `/images/${product.thumbnail ?  product.thumbnail : product.images[0]}`
 
     return (
         <>

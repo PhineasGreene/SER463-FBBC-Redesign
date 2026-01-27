@@ -1,8 +1,8 @@
 import {BrowserRouter, Routes, Route, Navigate} from "react-router-dom"
-import Header from "./Header.jsx";
-import ProductListPage from "./ProductListPage.jsx";
-import AboutPage from "./AboutPage.jsx";
-import ProductDetailPage from "./ProductDetailPage.jsx";
+import Header from "./components/Header.jsx";
+import ProductListPage from "./pages/ProductListPage.jsx";
+import AboutPage from "./pages/AboutPage.jsx";
+import ProductDetailPage from "./pages/ProductDetailPage.jsx";
 import products from "./products.json";
 
 function App() {

@@ -1,6 +1,6 @@
-import ProductThumbnail from "./ProductThumbnail.jsx";
-import products from "./products.json";
-import "./ProductListPage.css"
+import ProductThumbnail from "../components/ProductThumbnail.jsx";
+import products from "../products.json";
+import "./stylesheets/ProductListPage.css"
 
 function ProductListPage() {
     return (
