@@ -16,8 +16,10 @@ function BubbleButton({ index, setIndex, activeIndex }) {
 }
 
 function Slideshow({ images }) {
-    const [imageIndex, setImageIndex] = useState(0);
+    const [imageIndex, setImageIndex] = useState(0)
     const urls = images.map((name) => (`/images/${name}`))
+
+    if (imageIndex > images.length) setImageIndex(0)
 
     function handleImageClick() {
         setImageIndex((imageIndex + 1) % urls.length);

@@ -1,0 +1,23 @@
+.product-details-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 100px;
+}
+
+.product-details-text {
+    margin-left: 150px;
+    width: 500px;
+}
+
+.product-name {
+    margin-top: 0;
+}
+
+.product-description {
+    text-align: justify;
+}
+
+.variation-select-label {
+    margin-right: 5px;
+}
