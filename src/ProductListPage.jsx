@@ -1,8 +1,8 @@
 import ProductThumbnail from "./ProductThumbnail.jsx";
 import products from "./products.json";
-import "./ProductPage.css"
+import "./ProductListPage.css"
 
-function ProductPage() {
+function ProductListPage() {
     return (
         <>
             <h1>Products</h1>
@@ -19,4 +19,4 @@ function ProductPage() {
     )
 }
 
-export default ProductPage
+export default ProductListPage

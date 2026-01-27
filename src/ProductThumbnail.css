@@ -2,7 +2,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 30px;
+}
+
+.product-thumbnail-spacer {
+    padding: 30px;
 }
 
 .thumbnail-image {
