@@ -34,13 +34,13 @@ function Slideshow({ images }) {
             />
             <div className="bubble-container">
                 {
-                    urls.map((_, i) => (
+                    urls.length > 1 ? urls.map((_, i) => (
                         (<BubbleButton key={i}
                                        index={i}
                                        setIndex={setImageIndex}
                                        activeIndex={imageIndex}
                         />)
-                    ))
+                    )) : null
                 }
             </div>
         </div>

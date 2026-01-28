@@ -10,77 +10,115 @@ function Spec({ specData }) {
     )
 }
 
-function ProductDetailPage({ product}) {
-    const [v, setV] = useState(0)
-    const hasVariations = product["variations"] !== undefined
+function Details({ product }) {
+    const price = product["price"]
+    const description = product["description"]
+    const specs = product["specs"]
 
-    const var_names = hasVariations ?
-            product["variations"].map((variation) => (variation["name"])) : []
-    const images = hasVariations ?
-        product["variations"][v]["images"] : product["images"]
-    const price = hasVariations ?
-        product["variations"][v]["price"] : product["price"]
-    const var_description = hasVariations ?
-        product["variations"][v]["description"] : null
-    const specs = hasVariations ?
-        product["variations"][v]["specs"] : product["specs"]
+    return (
+        <>
+            <p className="product-price">
+                {price}
+            </p>
+
+            <p className="product-description">
+                {description}
+            </p>
+
+            {
+                specs ?
+                    <p className="product-specs">
+                        {specs.map((spec, index) =>
+                            (<Spec key={index} specData={spec} />))}
+                    </p> : null
+            }
+        </>
+    )
+}
+
+function VariatedDetails({ product, variationIndex, setVariation }) {
+    const description = product["description"]
+    const vList = product["variations"]
+    const vNamesList = vList.map(variation => variation["name"])
+    const vName = vNamesList[variationIndex]
+    const vPrice = vList[variationIndex]["price"]
+    const vDescription = vList[variationIndex]["description"]
+    const vSpecs = vList[variationIndex]["specs"] || []
 
     function handleVariationChange(event) {
-        setV(var_names.indexOf(event.target.value))
+        setVariation(
+            product["variations"]
+                .map(v => v.name)
+                .indexOf(event.target.value)
+        )
+    }
+
+    return (
+        <>
+            <p className="product-description">
+                {description}
+            </p>
+
+            <label className="variation-select-label"
+                   htmlFor="variation-input">
+                Select Variation:
+            </label>
+            <select id="variation-input"
+                    onChange={handleVariationChange}>
+                {
+                    vNamesList.map((name, index) =>
+                        (<option key={index} value={name}>
+                            {name}
+                        </option>))
+                }
+            </select>
+
+            <h2 className="variation-name">
+                {vName}
+            </h2>
+
+            <p className="product-price">
+                {vPrice}
+            </p>
+
+            <p className="product-description">
+                {vDescription}
+            </p>
+
+            <p className="product-specs">
+                {
+                    vSpecs.map((spec, index) =>
+                        (<Spec key={index} specData={spec}/>))
+                }
+            </p>
+        </>
+    )
+}
+
+function ProductDetailPage({ product}) {
+    const [variationIndex, setVariation] = useState(0)
+
+    let images, details
+
+    if (product["variations"] === undefined) {
+        images = product["images"]
+        details = Details({ product })
+    } else {
+        images = product["variations"][variationIndex]["images"]
+        details = VariatedDetails(
+            { product, variationIndex, setVariation },
+        )
     }
 
     return (
         <>
             <div className="product-details-container">
-                <Slideshow images={images} />
+                { images ? <Slideshow images={images}/> : null }
+
                 <div className="product-details-text">
                     <h1 className="product-name">{product["name"]}</h1>
 
-                    {
-                        hasVariations ?
-                            (
-                                <>
-                                    <p className="product-description">
-                                        {product.description}
-                                    </p>
-
-                                    <label className="variation-select-label"
-                                           htmlFor="variation-input">
-                                        Select Variation:
-                                    </label>
-                                    <select id="variation-input"
-                                            onChange={handleVariationChange}>
-                                        {
-                                            var_names.map((name, index) =>
-                                                (<option key={index} value={name}>
-                                                    {name}
-                                                </option>))
-                                        }
-                                    </select>
-
-                                    <h2 className="variation-name">
-                                        {var_names[v]}
-                                    </h2>
-
-                                </>
-                            )
-                            : null
-                    }
-
-                    <p className="product-price">
-                        {price}
-                    </p>
-
-                    <p className="product-description">
-                        {hasVariations ? var_description : product["description"]}
-                    </p>
-
-                    <p className="product-specs">
-                        {
-                            specs.map((spec, index) =>
-                                    (<Spec key={index} specData={spec} />))
-                        }
-                    </p>
+                    {details}
                 </div>
             </div>
         </>
