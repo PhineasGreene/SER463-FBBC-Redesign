@@ -3,7 +3,8 @@
     "name": "Andrew's Axle",
     "url": "andrews-axle",
     "images": ["andrews-axle-01.jpg", "andrews-axle-02.jpg"],
-    "price": "Email for a quote.",
+    "price": "$800",
+    "nprice": 800,
     "description": "Inspired by gripsport Axle Deadlift world record holder and designed after Herman Goerner's massive challenge barbell we have a 2-3/8\" axle barbell. Polished natural steel center at 2-3/8\" thick non-revolving. The bar is the full length and size as a competition Olympic barbell. The loading area is machined to fit high end bumper plates.",
     "specs": [
       {
@@ -22,7 +23,9 @@
   },
   {
     "name": "Legends Anvil",
+    "discontinued": true,
     "url": "legends-anvil",
+    "price": "$185-$285",
     "description": "Cast steel replicas from a real 170 pound anvil with a 3\" base that slopes at an uneven rate to the point. ",
     "thumbnail": "anvil-perfect-02.jpg",
     "variations": [
@@ -30,31 +33,44 @@
         "name": "Base Version",
         "images": ["anvil-base-01.jpg", "anvil-base-02.jpg", "anvil-casting.jpg"],
         "price": "$185",
+        "nprice": 185,
         "description": "Cast handle with eye-hook that can be hooked to any loading pin, cable machine or pull up bar to train your hands for the day that anvil lift crosses your path."
       },
       {
         "name": "Perfect Version",
         "images": ["anvil-perfect-01.jpg", "anvil-perfect-02.jpg", "anvil-casting.jpg"],
         "price": "$235",
+        "nprice": 235,
         "description": "Same Cast anvil including all the parts needed to simulate a real anvil at more than half the cost. Comes with the mounting bracket on the anvil to hook to an Omni Loading pin. Loading Pin included. Anvil head sits at a 25 Degree angle the same as the anvil it was cast from, And sits at the same height as the real thing. This is the most accurate anvil trainer available… short of having a full size anvil to train on. Note: This will be the version that will be required for record lists."
       },
       {
         "name": "Premium Version",
         "images": ["anvil-perfect-01.jpg", "anvil-perfect-02.jpg", "anvil-premium-01.jpg", "anvil-premium-02.jpg", "anvil-casting.jpg"],
         "price": "$285",
+        "nprice": 285,
         "description": "Same combo as the perfect vision but with the full Omni loading pin top that will allow you to use your loading pin with Climber pinches and any carabiner tools with ease."
       },
       {
         "name": "Pin Adapter (Adapter Only)",
         "images": ["anvil-adapter-01.jpg", "anvil-adapter-02.jpg"],
         "price": "$60",
+        "nprice": 60,
         "description": "For those looking to upgrade their base anvil to mount on to a Omni loading pin. Includes bolt."
       }
     ]
   },
   {
+    "name": "Bending Stock",
+    "price": "$5-$18",
+    "url": "bending-stock",
+    "thumbnail": "bending-stock-01.webp",
+    "custom": true
+  },
+  {
     "name": "Bender's Pads",
     "url": "benders-pads",
+    "price": "$10",
+    "nprice": 10,
     "description": "For those who bend steel.",
     "thumbnail": "benders-pads-01.jpg",
     "variations": [
@@ -62,6 +78,7 @@
         "name": "Leather",
         "images": ["benders-pads-leather-01.jpg", "benders-pads-leather-02.jpg", "benders-pads-01.jpg"],
         "price": "$10 per pair",
+        "nprice": 10,
         "description": "",
         "specs": [
           {
@@ -82,6 +99,7 @@
         "name": "Suede",
         "images": ["benders-pads-suede-01.jpg", "benders-pads-suede-02.jpg", "benders-pads-01.jpg"],
         "price": "$10 per pair",
+        "nprice": 10,
         "description": "",
         "specs": [
           {
@@ -102,6 +120,7 @@
         "name": "Cordura",
         "images": ["benders-pads-cordura-01.jpg"],
         "price": "$10 per pair",
+        "nprice": 10,
         "description": "Same wraps used by the benders battlefield forum.",
         "specs": [
           {

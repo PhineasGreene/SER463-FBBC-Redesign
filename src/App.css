@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
+
+body {
+    font-family: 'Crimson Text', serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    background: #EFEFEF;
+}
+
+.navbar-link {
+    color: black;
+    text-decoration: none;
+    font-size: large;
+    font-variant: small-caps;
+    font-weight: bold;
+}
+
+.page-title {
+    margin-left: 50px;
+}

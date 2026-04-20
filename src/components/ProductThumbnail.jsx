@@ -7,13 +7,16 @@ function ProductThumbnail({ product }) {
     return (
         <>
             <div className="product-thumbnail-spacer">
-                <Link to={`/products/${product.url}`}>
+                <Link to={`/products/${product.url}`} style={{ textDecoration: 'none' }}>
                     <div className="product-thumbnail-container">
                         <img className="thumbnail-image"
                              src={image_url}
                              alt={product.name}/>
 
-                        <span className="product-name">{product.name}</span>
+                        <span className="product-info">
+                            <span className="product-name">{product.name}</span>
+                            <span className="product-price">{product.price}</span>
+                        </span>
                     </div>
                 </Link>
             </div>

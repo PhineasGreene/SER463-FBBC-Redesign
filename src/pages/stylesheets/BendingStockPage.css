@@ -1,0 +1,19 @@
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.form-group {
+    display: inline-block;
+    margin-right: 40px;
+}
+
+.product-details-text {
+    width: 600px;
+}
+
+p {
+    width: 500px;
+}

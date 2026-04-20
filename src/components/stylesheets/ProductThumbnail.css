@@ -13,3 +13,14 @@
     width: 300px;
     height: 300px;
 }
+
+.product-info {
+    padding-top: 10px;
+    color: black;
+    font-size: Large;
+    width: 100%;
+}
+
+.product-info .product-price {
+    float: right;
+}

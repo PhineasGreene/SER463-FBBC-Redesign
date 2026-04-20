@@ -1,0 +1,137 @@
+[
+  {
+    "material": "Cold Rolled Steel",
+    "cross-sections": [
+      {
+        "shape": "Round",
+        "sizes": [
+          { "diam": "3/16", "price": 7 },
+          { "diam": "1/4", "price": 8 },
+          { "diam": "9/32", "price": 9 },
+          { "diam": "5/16", "price": 10 },
+          { "diam": "11/32", "price": 11},
+          { "diam": "3/8", "price": 12 },
+          { "diam": "25/64", "price": 14 },
+          { "diam": "13/32", "price": 15 },
+          { "diam": "27/64", "price": 16 },
+          { "diam": "7/16", "price": 18 }
+        ]
+      },
+      {
+        "shape": "Square",
+        "sizes": [
+          { "diam": "3/16", "price": 8 },
+          { "diam": "1/4", "price": 10 },
+          { "diam": "5/16", "price": 12 }
+        ]
+      },
+      {
+        "shape": "Hex",
+        "sizes": [
+          { "diam": "1/4", "price": 11.50 },
+          { "diam": "5/16", "price": 13 },
+          { "diam": "3/8", "price": 19 }
+        ]
+      }
+    ]
+  },
+  {
+    "material": "Drill Rod",
+    "cross-sections": [
+      {
+        "shape": "Round",
+        "sizes": [
+          { "diam": "17/64", "price": 17.50 },
+          { "diam": "I - 0.272", "price": 18 },
+          { "diam": "L - 0.29", "price": 19.50 },
+          { "diam": "19/64", "price": 20 },
+          { "diam": "N - 0.302", "price": 20.50 }
+        ]
+      }
+    ]
+  },
+  {
+    "material": "Stainless Steel",
+    "cross-sections": [
+      {
+        "shape": "Round",
+        "sizes": [
+          { "diam": "1/4", "price": 16 },
+          { "diam": "9/32", "price": 18.50 },
+          { "diam": "5/16", "price": 21 },
+          { "diam": "11/32", "price": 25 },
+          { "diam": "3/8", "price": 36 }
+        ]
+      },
+      {
+        "shape": "Square",
+        "sizes": [
+          { "diam": "1/4", "price": 24 },
+          { "diam": "5/16", "price": 32 }
+        ]
+      },
+      {
+        "shape": "Hex",
+        "sizes": [
+          { "diam": "1/4", "price": 24 },
+          { "diam": "5/16", "price": 28 },
+          { "diam": "3/8", "price": 34 }
+        ]
+      }
+    ]
+  },
+  {
+    "material": "Brass",
+    "cross-sections": [
+      {
+        "shape": "Round",
+        "sizes": [
+          { "diam": "3/8", "price": 55 },
+          { "diam": "1/2", "price": 70 }
+        ]
+      },
+      {
+        "shape": "Hex",
+        "sizes": [
+          { "diam": "3/8", "price": 55 }
+        ]
+      }
+    ]
+  },
+  {
+    "material": "Bolts",
+    "cross-sections": [
+      {
+        "shape": "Grade 2",
+        "sizes": [
+          { "diam": "1/4", "len": "5", "price": 6 },
+          { "diam": "1/4", "len": "6", "price": 6 },
+          { "diam": "5/16", "len": "5", "price": 8 },
+          { "diam": "5/16", "len": "6", "price": 10 }
+        ]
+      },
+      {
+        "shape": "Grade 5",
+        "sizes": [
+          { "diam": "1/4", "len": "5", "price": 8 },
+          { "diam": "1/4", "len": "6", "price": 9 },
+          { "diam": "1/4", "len": "7", "price": 11 },
+          { "diam": "5/16", "len": "5", "price": 11 },
+          { "diam": "5/16", "len": "6", "price": 12 },
+          { "diam": "5/16", "len": "7", "price": 13 }
+        ]
+      },
+      {
+        "shape": "Grade 8",
+        "sizes": [
+          { "diam": "1/4", "len": "5", "price": 12 },
+          { "diam": "1/4", "len": "6", "price": 12 },
+          { "diam": "1/4", "len": "7", "price": 14 },
+          { "diam": "5/16", "len": "5", "price": 24 },
+          { "diam": "5/16", "len": "6", "price": 26 },
+          { "diam": "5/16", "len": "7", "price": 28 }
+        ]
+      }
+    ]
+  }
+]

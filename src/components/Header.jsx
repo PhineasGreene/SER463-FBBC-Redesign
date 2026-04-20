@@ -19,6 +19,9 @@ function Header() {
                 <Link className="navbar-link" to="/records">
                     records
                 </Link>
+                <Link className="navbar-link" to="/cart">
+                    cart
+                </Link>
             </div>
         </>
     )

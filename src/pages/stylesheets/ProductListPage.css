@@ -4,3 +4,17 @@
     flex-wrap: wrap;
     justify-content: left;
 }
+
+.filters {
+    margin: 0 30px 0 30px;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.filters h3 {
+    margin: 0;
+}
+
+.filters input {
+    margin-right: 15px;
+}
